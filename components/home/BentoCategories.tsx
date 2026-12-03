@@ -39,7 +39,7 @@ export default function BentoCategories() {
           className="group relative overflow-hidden aspect-[4/5] lg:aspect-[5/6]"
         >
           <Photo
-            src="/brand_photos/home-tile-cosmetiques.webp"
+            src="/brand_photos/home-tile-products.webp"
             alt={t("bento.cosmetiques_title")}
             fill
             sizes="(min-width: 1024px) 50vw, 100vw"

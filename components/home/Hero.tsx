@@ -14,11 +14,11 @@ export default function Hero() {
   return (
     <section className="relative h-[90svh] min-h-[560px] overflow-hidden">
       <Photo
-        src="/brand_photos/home-hero-products.webp"
+        src="/brand_photos/home-hero-arch2.webp"
         alt={t("hero.alt")}
         fill
         priority
-        className="object-[54%_50%]"
+        className="object-[40%_50%]"
         containerClassName="absolute inset-0"
       />
 
