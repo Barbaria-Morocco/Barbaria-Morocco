@@ -15,7 +15,7 @@ export default function EditorialBlock() {
     <section className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-12 lg:gap-20 items-center">
       <Reveal>
         <Photo
-          src="/brand_photos/brand-lifestyle-1.jpg"
+          src="/brand_photos/home-editorial.webp"
           alt={t("editorial.photo_alt")}
           width={1100}
           height={1380}
